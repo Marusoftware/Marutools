@@ -20,7 +20,7 @@ udfkit = "^0.2.0"
 [tool.poetry.group.tkgui.dependencies]
 tkfilebrowser = "^2.3.2"
 ttkthemes = "^3.2.2"
-Pillow = "^10.3.0"
+Pillow = ">=10.3,<14.0"
 gttk = "^0.6.1"
 
 [build-system]
